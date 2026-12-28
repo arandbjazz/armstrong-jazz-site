@@ -40,3 +40,9 @@
 .race-registration-note{max-width:530px;margin:18px auto 0;text-align:center;color:#d8e3ef;font-size:16px;line-height:1.5}
 
 .sponsor-levels .sponsor-benefit{display:block;font-size:14px;font-weight:400;line-height:1.4;margin-top:4px}
+
+/* Homepage logo sits above, never over, the band photograph. */
+.hero-inner{display:block;text-align:center}
+.hero h1.hero-logo{position:static;transform:none;margin:18px auto;background:transparent;border-radius:0;box-shadow:none;backdrop-filter:none;padding:0}
+.hero-photo-wrap{max-width:800px;margin:38px auto 0}
+.hero-photo-wrap .hero-photo{margin-top:0}
