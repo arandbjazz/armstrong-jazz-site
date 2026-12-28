@@ -46,3 +46,6 @@
 .hero h1.hero-logo{position:static;transform:none;margin:18px auto;background:transparent;border-radius:0;box-shadow:none;backdrop-filter:none;padding:0}
 .hero-photo-wrap{max-width:800px;margin:38px auto 0}
 .hero-photo-wrap .hero-photo{margin-top:0}
+
+.sponsor-download{text-align:center;margin:24px 0}
+.sponsor-download .race-register-button{max-width:100%;box-sizing:border-box;white-space:normal}
