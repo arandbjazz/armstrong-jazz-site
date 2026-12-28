@@ -12,3 +12,5 @@
 .race-shirt{background:#f3f6fa;padding:70px 0}.race-shirt-inner{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:50px}.race-shirt p:not(.eyebrow){font-size:19px;line-height:1.6;max-width:440px}.race-shirt img{width:100%;max-width:340px;height:auto;display:block;background:white}@media(max-width:650px){.race-shirt{padding:55px 0}.race-shirt-inner{grid-template-columns:1fr;gap:22px}.race-shirt img{max-width:100%}}
 
 .race-sponsor-shirt{padding:70px 0;background:#fff}.race-sponsor-shirt img{display:block;width:100%;height:auto;margin-top:28px}@media(max-width:650px){.race-sponsor-shirt{padding:55px 0}.race-sponsor-shirt img{margin-top:22px}}
+
+.hero h1.hero-logo{display:block;background:#fff;padding:18px;max-width:450px}.hero-logo img{display:block;width:100%;height:auto}@media(max-width:650px){.hero h1.hero-logo{max-width:100%;padding:14px}}
