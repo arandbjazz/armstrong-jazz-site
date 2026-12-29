@@ -52,3 +52,6 @@
 
 /* Armstrong Jazz social links in the shared header */
 .jazz-social{display:flex;align-items:center;flex-shrink:0}.jazz-social a{display:grid;place-items:center;width:44px;height:44px;color:var(--navy);border-radius:6px}.jazz-social a:hover,.jazz-social a:focus-visible{background:#f1f5f9;color:#b75119}.jazz-social svg{width:23px;height:23px}.nav-wrap nav{gap:18px}@media(max-width:1050px){.nav-wrap{flex-wrap:wrap;padding:15px 0 10px;gap:8px}.nav-wrap nav{order:3;width:100%;justify-content:flex-start;gap:6px 19px;flex-wrap:wrap}.jazz-social{margin-left:auto}}
+
+/* Keep the shared header compact on very narrow phones. */
+@media (max-width:359px){.nav-wrap .brand-logo{width:140px}.nav-wrap nav{column-gap:10px}}
